@@ -1,0 +1,16 @@
+#include<stdio.h>
+void main()
+{  
+    printf("Welcome dear student\n Have you scored 75 percent or above in your HSC board exam ");
+    int n;
+    printf("\n1.yes \n 2.no \n 3.more than 65 percent but sc/st candidates \n-----------");
+    scanf("%d",&n);
+    if(n==1) { printf("yes u can appear for your exam");}
+    else if (n==3) { printf("yes u can appear for your exam");}
+    else if (n>3){printf(" it seems like something went wrong");}
+    else { printf("sorry \nyou cant appear for exam\n");}
+    printf("\nAre you a PCM Student\n1.Yes\n2.No");
+    scanf("%d",&n);
+    if(n==1){printf("yes you can appear for  JEE  exam");}
+    else if (n==2){printf("You cant appear for JEE exam");}
+}
